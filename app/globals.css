@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #12191c;
+}
+
+body {
+  background: var(--background);
+  font-family: Poppins;
+  overflow-x: hidden !important;
+}
+@keyframes float {
+  0%,
+  100% {
+    transform: rotate(12deg) translateY(0);
+  }
+  50% {
+    transform: rotate(12deg) translateY(-10px);
+  }
+}
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+.blurry {
+  filter: blur(80px);
+}
+.blurry-30 {
+  filter: blur(30px);
+}
+.blurry-100 {
+  filter: blur(110px);
+}
+.blurry-50 {
+  filter: blur(50px);
+}
+.glassy {
+  border-radius: 30px;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(50px);
+  -webkit-backdrop-filter: blur(50px);
+  border: 1px solid rgba(0, 0, 0, 0.11);
+}
