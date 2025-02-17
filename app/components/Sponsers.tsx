@@ -6,7 +6,7 @@ export default function Sponsers() {
   return (
     <div className='relative'>
       <Image
-        className='-z-10 absolute left-4 bottom-2 animate-bounce-slow transition duration-1000'
+        className='-z-10 absolute lg:block hidden left-4 bottom-2 animate-bounce-slow transition duration-1000'
         src={square}
         alt='square'
       />

@@ -1,19 +1,21 @@
 import Hero from '../components/Hero'
-import Nav from '../components/Nav'
+
 import StickyScroll from '../components/ImageSlider'
 import Sponsers from '../components/Sponsers'
 import WhyChooseUs from '../components/WhyChooseUs'
 import GridPattern from '../components/ui/InteractiveGrid'
-import ServicesSection from '../components/ServicesSection'
+
 import Blurlayer from '../components/ui/Blurlayer'
+import Header from '../components/navbar/Header'
+import ServicesContainer from '../components/services-section/ServicesContainer'
 
 export {
   Hero,
-  Nav,
+  Header,
   StickyScroll,
   Sponsers,
   WhyChooseUs,
   GridPattern,
-  ServicesSection,
+  ServicesContainer,
   Blurlayer,
 }

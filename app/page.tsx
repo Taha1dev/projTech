@@ -3,11 +3,11 @@
 import {
   GridPattern,
   Hero,
-  Nav,
+  Header,
   Sponsers,
   StickyScroll,
   WhyChooseUs,
-  ServicesSection,
+  ServicesContainer,
   Blurlayer,
 } from './constants/barel.components'
 
@@ -15,7 +15,7 @@ export default function Home() {
   return (
     <>
       <GridPattern />
-      <Nav />
+      <Header />
       <div className='container mx-auto flex flex-col gap-20 items-center relative mt-7 mb-14'>
         <Blurlayer />
         <Hero />
@@ -23,7 +23,7 @@ export default function Home() {
       <Sponsers />
       <WhyChooseUs />
       <StickyScroll />
-      <ServicesSection />
+      <ServicesContainer />
     </>
   )
 }
